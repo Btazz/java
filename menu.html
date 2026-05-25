@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menú</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body class="menu">
+<header>
+  <h1>Menú</h1>
+  <nav>
+    <a href="inicio.html">Inicio</a>
+    <a href="menu.html">Menú</a>
+    <a href="nosotros.html">Nosotros</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
+
+  <div class="cart-header">
+    <button class="cart-btn" onclick="location.href='carrito.html';">
+      🛒
+    </button>
+  </div>
+</header>
+
+<img src="img/logo.png" alt="Logo" class="logo">
+
+<main class="contenedor-menu">
+
+  <!-- DORILOCOS -->
+  <section class="card">
+    <img src="img/doriloco.jpg" alt="Dorilocos">
+    <h3>DORILOCOS</h3>
+    <p>Papas con verduras, gomitas, chile y salsas.</p>
+    <div>
+      <input type="number" value="1" min="1" max="10" style="width: 50px;" class="qty-input" data-id="dorilocos">
+      <button data-id="dorilocos" data-price="80" data-name="Dorilocos" class="product-btn">
+        Añadir al carrito
+      </button>
+    </div>
+  </section>
+
+  <!-- DORIESQUITE -->
+  <section class="card">
+    <img src="img/doriesquite.jpg" alt="Doriesquite">
+    <h3>DORIESQUITE</h3>
+    <p>Sabritas con esquite, mayonesa, queso, chile y salsa.</p>
+    <div>
+      <input type="number" value="1" min="1" max="10" style="width: 50px;" class="qty-input" data-id="doriesquite">
+      <button data-id="doriesquite" data-price="70" data-name="Doriesquite" class="product-btn">
+        Añadir al carrito
+      </button>
+    </div>
+  </section>
+
+  <!-- LECHITAS -->
+  <section class="card">
+    <img src="img/lechitas.jpg" alt="Lechitas">
+    <h3>LECHITAS PREPARADAS</h3>
+    <p>Lechitas congeladas con crema batida, chispas, chocolate y banderillas de chocolate.</p>
+    <div>
+      <input type="number" value="1" min="1" max="10" style="width: 50px;" class="qty-input" data-id="lechitas">
+      <button data-id="lechitas" data-price="60" data-name="Lechitas Preparadas" class="product-btn">
+        Añadir al carrito
+      </button>
+    </div>
+  </section>
+
+  <!-- CHICHARRONES -->
+  <section class="card">
+    <img src="img/chicharrones.jpg" alt="Chicharrones">
+    <h3>CHICHARRONES PREPARADOS</h3>
+    <p>Con salsa, cueritos, lechuga, aguacate, jitomate, queso y crema.</p>
+    <div>
+      <input type="number" value="1" min="1" max="10" style="width: 50px;" class="qty-input" data-id="chicharrones">
+      <button data-id="chicharrones" data-price="75" data-name="Chicharrones Preparados" class="product-btn">
+        Añadir al carrito
+      </button>
+    </div>
+  </section>
+
+ <section class="card">
+    <img src="img/Azulitos.jpg" alt="Azulitos">
+    <h3>Azulitos</h3>
+    <p>Con o sin alcohol; con bebidas energizantes y gomitas.</p>
+    <div>
+      <input type="number" value="1" min="1" max="10" style="width: 50px;" class="qty-input" data-id="Azulitos">
+      <button data-id="Azulitos" data-price="75" data-name="Azulitos" class="product-btn">
+        Añadir al carrito
+      </button>
+    </div>
+  </section>
+
+ <section class="card">
+    <img src="img/Alitas.jpg" alt="Alitas">
+    <h3>Alitas</h3>
+    <p>De BBQ, valentina o mango-habanero.</p>
+    <div>
+      <input type="number" value="1" min="1" max="10" style="width: 50px;" class="qty-input" data-id="Alitas">
+      <button data-id="Alitas" data-price="75" data-name="Alitas" class="product-btn">
+        Añadir al carrito
+      </button>
+    </div>
+  </section>
+
+
+
+</main>
+
+<script src="carrito.js"></script>
+</body>
+</html>

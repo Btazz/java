@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Botanas Crazy</title>
+  <link rel="stylesheet" href="estilos.css">
+ </head>
+<body class="inicio">
+<header>
+  <h1>Botanas Crazy</h1>
+  <nav>
+    <a href="inicio.html">Inicio</a>
+    <a href="menu.html">Menú</a>
+    <a href="nosotros.html">Nosotros</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
+
+  <div class="cart-header">
+    <button class="cart-btn" onclick="document.getElementById('cart-container').style.display = 'block';">
+      🛒 
+    </button>
+  </div>
+</header>
+
+<img src="img/logo.png" alt="Logo" class="logo">
+
+<main>
+  <section class="hero">
+    <h2>¡Bienvenidos!</h2>
+    <p>Las mejores botanas con sabor único y calidad.</p>
+  </section>
+
+  <div id="cart-container" class="cart" style="display: none;">
+    <h3>Carrito de compras</h3>
+    <div id="cart-items"></div>
+    <p><strong>Total:</strong> <span id="cart-total">0.00</span> MXN</p>
+  </div>
+</main>
+
+<script src="carrito.js"></script>
+</body>
+</html>
